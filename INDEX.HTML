@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUBG Battlegrounds</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+}
+
+header {
+    background: #171717;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: orange;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+    rgba(0,0,0,.65),
+    rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600')
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.btn {
+    background: orange;
+    color: black;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: orange;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 30px 20px;
+    border-radius: 10px;
+    border: 1px solid #444;
+}
+
+.card h3 {
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.maps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.map {
+    background: #292929;
+    padding: 25px;
+    width: 200px;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.download {
+    background: #222;
+}
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PUBG</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#maps">Maps</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>PUBG BATTLEGROUNDS</h1>
+
+    <p>
+    Enter the battlefield, fight for survival,
+    build your strategy and become the ultimate champion!
+    </p>
+
+    <a href="#about" class="btn">EXPLORE GAME</a>
+</div>
+
+<section class="about" id="about">
+    <h2>ABOUT PUBG</h2>
+
+    <p>
+    PUBG stands for PlayerUnknown's Battlegrounds.
+    It is an exciting battle royale game where players
+    compete against each other to become the last survivor.
+    Explore different locations, collect equipment,
+    use vehicles and develop smart strategies.
+    Teamwork and survival are important parts of the game.
+    </p>
+</section>
+
+<section id="features">
+    <h2>GAME FEATURES</h2>
+
+    <div class="features">
+
+        <div class="card">
+            <h3>Battle Royale</h3>
+            <p>Experience exciting survival battles in a large battlefield.</p>
+        </div>
+
+        <div class="card">
+            <h3>Weapons</h3>
+            <p>Explore a variety of weapons and equipment.</p>
+        </div>
+
+        <div class="card">
+            <h3>Multiplayer</h3>
+            <p>Play with friends and enjoy team-based gameplay.</p>
+        </div>
+
+        <div class="card">
+            <h3>Vehicles</h3>
+            <p>Explore the battlefield using different vehicles.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="maps">
+    <h2>POPULAR MAPS</h2>
+
+    <div class="maps">
+        <div class="map">Erangel</div>
+        <div class="map">Miramar</div>
+        <div class="map">Sanhok</div>
+        <div class="map">Vikendi</div>
+    </div>
+</section>
+
+<section class="download">
+    <h2>READY FOR BATTLE?</h2>
+    <p>Explore the world of PUBG Battlegrounds!</p>
+
+    <a class="btn"
+    href="https://pubg.com/"
+    target="_blank">
+    OFFICIAL PUBG WEBSITE
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 PUBG Gaming Website | Created for Learning</p>
+</footer>
+
+</body>
+</html>
